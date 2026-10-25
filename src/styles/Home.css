@@ -1,8 +1,8 @@
 .home-page {
   --home-ink: #0b1633;
   --home-text: #233251;
-  --home-muted: #68748b;
-  --home-blue: #246bfd;
+  --home-muted: #59677e;
+  --home-blue: #1a56c6;
   --home-blue-dark: #174bc9;
   --home-blue-soft: #edf4ff;
   --home-line: #dfe6f0;
@@ -208,7 +208,7 @@
   position: relative;
   margin: 0;
   padding-right: 24px;
-  color: #8a96aa;
+  color: #59677e;
   font-size: 0.76rem;
   font-weight: 750;
   letter-spacing: 0.08em;
@@ -337,7 +337,7 @@
   width: 116px;
   padding: 5px 12px;
   border-radius: 999px;
-  color: #9aa5b7;
+  color: #59677e;
   background: #f0f3f8;
   font-size: 0.6rem;
   text-align: center;
@@ -523,7 +523,7 @@
 
 .home-showcase__floating--score > span {
   display: block;
-  color: #7c879a;
+  color: #59677e;
   font-size: 0.62rem;
   font-weight: 750;
   text-transform: uppercase;
@@ -585,7 +585,7 @@
   display: flex;
   align-items: center;
   gap: 11px;
-  color: #8e99ab !important;
+  color: #59677e !important;
   font-size: 0.64rem;
   font-weight: 800;
   letter-spacing: 0.14em;
@@ -693,7 +693,7 @@
 .home-section__intro h2 span,
 .home-method__heading h2 span {
   display: block;
-  color: #7f8da5;
+  color: #59677e;
   font-weight: 470;
 }
 
@@ -772,14 +772,14 @@
 }
 
 .home-service-card__top span {
-  color: #a5afbf;
+  color: #65728a;
   font-size: 0.72rem;
   font-weight: 850;
   letter-spacing: 0.12em;
 }
 
 .home-service-card__top svg {
-  color: #a5afbf;
+  color: #65728a;
 }
 
 .home-service-card h3 {
@@ -832,7 +832,7 @@
 }
 
 .home-service-card:hover > p {
-  color: rgba(255, 255, 255, 0.76);
+  color: #ffffff;
 }
 
 .home-service-card:hover li {
@@ -915,7 +915,7 @@
 }
 
 .home-project-card__browser-bar span {
-  color: #9ba6b6;
+  color: #59677e;
   font-size: 0.55rem;
   font-weight: 800;
 }
@@ -1039,7 +1039,7 @@
 
 .home-project-card__info p {
   margin: 0;
-  color: #8490a4;
+  color: #59677e;
   font-size: 0.79rem;
 }
 
@@ -1211,7 +1211,7 @@
   color: #ffffff;
   background:
     radial-gradient(circle at 80% 20%, rgba(121, 174, 255, 0.45), transparent 28%),
-    linear-gradient(135deg, #246bfd 0%, #1549cb 100%);
+    linear-gradient(135deg, #1a56c6 0%, #123b9e 100%);
 }
 
 .home-cta::before {
@@ -1246,7 +1246,7 @@
 .home-cta__inner > span {
   display: inline-block;
   margin-bottom: 24px;
-  color: rgba(255, 255, 255, 0.72);
+  color: #ffffff;
   font-size: 0.72rem;
   font-weight: 850;
   letter-spacing: 0.16em;
@@ -1263,7 +1263,7 @@
 
 .home-cta h2 em {
   display: block;
-  color: #bed5ff;
+  color: #d7e4ff;
   font-style: normal;
   font-weight: 470;
 }
@@ -1271,7 +1271,7 @@
 .home-cta p {
   max-width: 650px;
   margin: 29px auto 36px;
-  color: rgba(255, 255, 255, 0.78);
+  color: #ffffff;
   font-size: 1.05rem;
   line-height: 1.75;
 }

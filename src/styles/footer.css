@@ -1,8 +1,8 @@
 .footer {
   --footer-ink: #0b1633;
   --footer-text: #3d4b66;
-  --footer-muted: #7a879b;
-  --footer-blue: #246bfd;
+  --footer-muted: #59677e;
+  --footer-blue: #1a56c6;
   --footer-blue-dark: #174bc9;
   --footer-line: #dfe6f0;
   --footer-surface: #f5f8fc;
@@ -51,7 +51,7 @@
   align-items: center;
   gap: 9px;
   margin: 0;
-  color: #68758a;
+  color: #59677e;
   font-size: clamp(0.95rem, 1.5vw, 1.12rem);
 }
 
@@ -150,7 +150,7 @@
   align-items: center;
   gap: 10px;
   margin-top: 28px;
-  color: #647187;
+  color: #59677e;
   font-size: 0.65rem;
   font-weight: 820;
   letter-spacing: 0.07em;
@@ -183,7 +183,7 @@
 .footer__links a {
   position: relative;
   width: fit-content;
-  color: #657287 !important;
+  color: #59677e !important;
   font-size: 0.9rem;
   font-weight: 620;
   line-height: 1.5;
@@ -226,7 +226,7 @@
 .footer__services li {
   position: relative;
   padding-left: 14px;
-  color: #657287;
+  color: #59677e;
   font-size: 0.9rem;
   font-weight: 620;
   line-height: 1.5;
@@ -280,7 +280,7 @@
 
 .footer__contactLinks a > span {
   grid-column: 1;
-  color: #929dae;
+  color: #59677e;
   font-size: 0.59rem;
   font-weight: 820;
   letter-spacing: 0.11em;
@@ -300,7 +300,7 @@
   grid-column: 2;
   grid-row: 1 / span 2;
   align-self: center;
-  color: #8c98aa;
+  color: #59677e;
 }
 
 /* =========================
@@ -378,7 +378,7 @@
 
 .footer a:focus-visible,
 .footer button:focus-visible {
-  outline: 3px solid rgba(36, 107, 253, 0.28);
+  outline: 3px solid var(--footer-blue-dark);
   outline-offset: 4px;
 }
 

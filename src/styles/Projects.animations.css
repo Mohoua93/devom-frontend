@@ -99,17 +99,6 @@
   }
 }
 
-@keyframes devomp-text-pulse {
-  0%,
-  100% {
-    opacity: 0.55;
-  }
-
-  50% {
-    opacity: 1;
-  }
-}
-
 /* ================= HERO ================= */
 
 .projects-label {
@@ -329,16 +318,6 @@
     devomp-loader-glow
     1.6s
     ease-out
-    infinite;
-}
-
-.projects-state:not(
-  .projects-state--error
-) p {
-  animation:
-    devomp-text-pulse
-    1.6s
-    ease-in-out
     infinite;
 }
 

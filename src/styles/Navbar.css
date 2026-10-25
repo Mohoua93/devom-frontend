@@ -1,8 +1,8 @@
 .navbar {
   --nav-ink: #0b1633;
   --nav-text: #34425e;
-  --nav-muted: #7b879b;
-  --nav-blue: #246bfd;
+  --nav-muted: #59677e;
+  --nav-blue: #1d5fd7;
   --nav-blue-dark: #174bc9;
   --nav-line: #e2e8f1;
   --nav-height: 82px;
@@ -81,7 +81,7 @@
 .navbar__brandCaption {
   position: relative;
   padding-left: 14px;
-  color: #8a95a8;
+  color: #59677e;
   font-size: 0.58rem;
   font-weight: 800;
   letter-spacing: 0.16em;
@@ -116,7 +116,7 @@
   display: inline-flex;
   align-items: center;
   min-height: 42px;
-  color: #6d798e !important;
+  color: #59677e !important;
   font-size: 0.84rem;
   font-weight: 760;
   text-decoration: none;
@@ -163,7 +163,7 @@
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  color: #778398;
+  color: #59677e;
   font-size: 0.67rem;
   font-weight: 800;
   letter-spacing: 0.06em;
@@ -390,7 +390,7 @@
 .navbar__mobileNumber {
   align-self: start;
   padding-top: 8px;
-  color: #99a5b7;
+  color: #65728a;
   font-size: 0.64rem;
   font-weight: 850;
   letter-spacing: 0.12em;
@@ -399,7 +399,7 @@
 .navbar__mobileLink svg {
   width: 24px;
   height: 24px;
-  color: #a1adbf;
+  color: #59677e;
 }
 
 .navbar__mobileLink:hover,
@@ -430,7 +430,7 @@
 .navbar__mobilePitch p {
   max-width: 510px;
   margin: 10px 0 21px;
-  color: #69768b;
+  color: #59677e;
   font-size: 0.92rem;
   line-height: 1.65;
 }
@@ -466,7 +466,7 @@
   margin-top: 34px;
   padding-top: 23px;
   border-top: 1px solid #dce4ef;
-  color: #7f8b9e;
+  color: #59677e;
   font-size: 0.65rem;
   font-weight: 750;
   letter-spacing: 0.05em;
@@ -489,7 +489,7 @@
 .navbar__burger:focus-visible,
 .navbar__mobileLink:focus-visible,
 .navbar__mobileCta:focus-visible {
-  outline: 3px solid rgba(36, 107, 253, 0.28);
+  outline: 3px solid var(--nav-blue-dark);
   outline-offset: 4px;
 }
 

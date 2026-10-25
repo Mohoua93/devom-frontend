@@ -1,26 +1,17 @@
 @keyframes home-rise {
   from {
-    opacity: 0;
     transform: translateY(30px);
   }
   to {
-    opacity: 1;
     transform: translateY(0);
   }
 }
 
-@keyframes home-fade {
-  from { opacity: 0; }
-  to { opacity: 1; }
-}
-
 @keyframes home-showcase-in {
   from {
-    opacity: 0;
     transform: translateY(38px) rotateY(-8deg) scale(0.96);
   }
   to {
-    opacity: 1;
     transform: translateY(0) rotateY(0) scale(1);
   }
 }
@@ -52,33 +43,27 @@
 
 @keyframes home-reveal {
   from {
-    opacity: 0;
     transform: translateY(44px);
   }
   to {
-    opacity: 1;
     transform: translateY(0);
   }
 }
 
 @keyframes home-reveal-left {
   from {
-    opacity: 0;
     transform: translateX(-35px);
   }
   to {
-    opacity: 1;
     transform: translateX(0);
   }
 }
 
 @keyframes home-card-curtain {
   from {
-    opacity: 0;
     clip-path: inset(0 0 100% 0);
   }
   to {
-    opacity: 1;
     clip-path: inset(0 0 0 0);
   }
 }
@@ -152,10 +137,6 @@
 
 .home-scroll-hint i::after {
   animation: home-scroll-line 2.2s ease-in-out infinite;
-}
-
-.home-tech-strip {
-  animation: home-fade 900ms ease 900ms backwards;
 }
 
 /* =========================

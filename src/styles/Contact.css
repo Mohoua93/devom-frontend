@@ -21,8 +21,8 @@ body {
 .contact-page {
   --contact-ink: #0b1633;
   --contact-text: #34425d;
-  --contact-muted: #718097;
-  --contact-blue: #246bfd;
+  --contact-muted: #59677e;
+  --contact-blue: #1a56c6;
   --contact-blue-dark: #174bc9;
   --contact-blue-soft: #eaf2ff;
   --contact-line: #dfe6f0;
@@ -230,7 +230,7 @@ body {
 }
 
 .contact-hero__panel-top > span:last-child {
-  color: #91a1bd;
+  color: #b4c2d8;
   font-size: 0.58rem;
   font-weight: 800;
   letter-spacing: 0.13em;
@@ -409,7 +409,7 @@ body {
 .contact-channels > a > svg {
   width: 20px;
   height: 20px;
-  color: #8d9bb0;
+  color: #59677e;
   transition:
     color 220ms ease,
     transform 220ms ease;
@@ -546,7 +546,7 @@ body {
 }
 
 .contact-form__label-row small {
-  color: #8b98ac;
+  color: #59677e;
   font-size: 0.67rem;
   font-weight: 720;
 }
@@ -554,7 +554,7 @@ body {
 .contact-form input,
 .contact-form textarea {
   width: 100%;
-  border: 1px solid #d7e0ed;
+  border: 1px solid #7f8b9e;
   border-radius: 14px;
   color: var(--contact-ink);
   background: rgba(255, 255, 255, 0.92);
@@ -581,7 +581,7 @@ body {
 
 .contact-form input::placeholder,
 .contact-form textarea::placeholder {
-  color: #9ba8ba;
+  color: #59677e;
 }
 
 .contact-form input:hover,
@@ -591,7 +591,7 @@ body {
 
 .contact-form input:focus,
 .contact-form textarea:focus {
-  border-color: rgba(36, 107, 253, 0.58);
+  border-color: var(--contact-blue);
   background: #ffffff;
   box-shadow: 0 0 0 4px rgba(36, 107, 253, 0.09);
 }
@@ -649,7 +649,7 @@ body {
 
 .contact-form__privacy {
   margin: -7px 0 0;
-  color: #8a97aa;
+  color: #59677e;
   font-size: 0.68rem;
   line-height: 1.55;
   text-align: center;
@@ -723,7 +723,7 @@ body {
 .contact-page button:focus-visible,
 .contact-page input:focus-visible,
 .contact-page textarea:focus-visible {
-  outline: 3px solid rgba(36, 107, 253, 0.28);
+  outline: 3px solid var(--contact-blue-dark);
   outline-offset: 3px;
 }
 
