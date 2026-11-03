@@ -3,7 +3,7 @@
     "id": 1,
     "title": "Les Colis du Coeur",
     "image": "/images/logo-cdc.png",
-    "description": "Création de site web pour une associations humanitaires qui oeuvre princiapelement en Afrique et en Asie, auprès des plus démunies.",
+    "description": "Création d’un site web pour une association humanitaire qui œuvre principalement en Afrique et en Asie auprès des personnes les plus démunies.",
     "technologies": ["HTML", "CSS", "JavaScript", "React"],
     "liveLink": "https://www.colisducoeur.fr/"
   },
