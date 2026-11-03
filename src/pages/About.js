@@ -50,7 +50,7 @@ const methodSteps = [
   {
     number: "01",
     title: "Comprendre",
-    text: "Nous clarifions votre activité, votre cible, vos objectifs et les besoins réels de vos visiteurs.",
+    text: "Je clarifie votre activité, votre cible, vos objectifs et les besoins réels de vos visiteurs.",
   },
   {
     number: "02",
@@ -311,9 +311,7 @@ const About = () => {
 
             <p>
               Un projet bien cadré évite les mauvaises
-              surprises. Vous savez où nous allons, pourquoi
-              nous faisons chaque choix et quelle est la
-              prochaine étape.
+              surprises. Vous savez où nous allons, pourquoi je fais chaque choix et quelle est la prochaine étape.
             </p>
           </div>
 
