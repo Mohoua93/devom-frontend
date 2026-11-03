@@ -137,7 +137,7 @@ const Home = () => {
                 <ArrowUpRight />
               </Link>
 
-              <Link to="/projets" className="home-button home-button--ghost">
+              <Link to="/a-propos" className="home-button home-button--ghost">
                 Découvrir mes projets
                 <ArrowRight />
               </Link>
