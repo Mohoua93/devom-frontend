@@ -81,7 +81,7 @@ const processSteps = [
   {
     number: "01",
     title: "Écouter",
-    text: "Nous clarifions votre besoin, vos objectifs et les attentes de vos futurs visiteurs.",
+    text: "Je clarifie votre besoin, vos objectifs et les attentes de vos futurs visiteurs.",
   },
   {
     number: "02",
@@ -137,7 +137,7 @@ const Home = () => {
                 <ArrowUpRight />
               </Link>
 
-              <Link to="/a-propos" className="home-button home-button--ghost">
+              <Link to="/projets" className="home-button home-button--ghost">
                 Découvrir mes projets
                 <ArrowRight />
               </Link>
@@ -360,7 +360,7 @@ const Home = () => {
             du détail pour accompagner chaque client avec une approche directe,
             humaine et adaptée à ses objectifs.
           </p>
-          <Link to="/about" className="home-text-link">
+          <Link to="/a-propos" className="home-text-link">
             En savoir plus sur DEVOM
             <ArrowUpRight />
           </Link>
