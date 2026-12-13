@@ -117,9 +117,9 @@ function Footer() {
           </h3>
 
           <div className="footer__contactLinks">
-            <a href="mailto:oualid.mohamed.oualid@gmail.com">
+            <a href="mailto:info@devom.fr">
               <span>E-mail</span>
-              <strong>oualid.mohamed.oualid@gmail.com</strong>
+              <strong>info@devom.fr</strong>
               <ArrowUpRight />
             </a>
 
