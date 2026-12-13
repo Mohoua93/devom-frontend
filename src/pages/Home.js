@@ -15,17 +15,6 @@ const ArrowUpRight = () => (
   </svg>
 );
 
-const ArrowRight = () => (
-  <svg
-    aria-hidden="true"
-    viewBox="0 0 24 24"
-    fill="none"
-    xmlns="http://www.w3.org/2000/svg"
-  >
-    <path d="M5 12h14m-5-5 5 5-5 5" stroke="currentColor" strokeWidth="1.8" />
-  </svg>
-);
-
 const services = [
   {
     number: "01",
@@ -59,21 +48,24 @@ const projects = [
     category: "Transport privé haut de gamme",
     stack: "React · Express · Multilingue",
     theme: "project-card--midnight",
-    monogram: "CBM",
+    logo: "/images/logo%20CBM%20transp.png",
+    logoAlt: "Logo CBM Services & Car",
   },
   {
     name: "Les Colis du Cœur",
     category: "Association humanitaire",
     stack: "React · Responsive · Média",
     theme: "project-card--coral",
-    monogram: "CDC",
+    logo: "/images/logo-cdc.png",
+    logoAlt: "Logo Les Colis du Cœur",
   },
   {
     name: "Maison de l’Horlogerie",
     category: "Service horloger spécialisé",
     stack: "React · SEO · Conversion",
     theme: "project-card--sand",
-    monogram: "MH",
+    logo: "/images/logo-MDH.png",
+    logoAlt: "Logo Maison de l’Horlogerie",
   },
 ];
 
@@ -106,111 +98,78 @@ const Home = () => {
     "Bonjour 👋 je viens de votre site DEVOM. J’aimerais discuter d’un projet web.";
   const encodedMessage = encodeURIComponent(presetMessage);
   const whatsappUrl = `https://wa.me/${phone}?text=${encodedMessage}`;
+  const heroVideoScenes = [
+    "/videos/devom-woman-documents.mp4",
+    "/videos/devom-developers-source.mp4",
+  ];
+  const advanceHeroVideo = (event) => {
+    const video = event.currentTarget;
+    const currentScene = Number(video.dataset.scene || 0);
+    const nextScene = (currentScene + 1) % heroVideoScenes.length;
+    video.dataset.scene = String(nextScene);
+    video.src = heroVideoScenes[nextScene];
+    video.load();
+    video.addEventListener(
+      "loadedmetadata",
+      () => {
+        video.playbackRate = 1.35;
+        video.play().catch(() => {});
+      },
+      { once: true }
+    );
+  };
 
   return (
     <main className="home-page">
       <section className="home-hero" aria-labelledby="home-main-title">
-        <div className="home-hero__orb home-hero__orb--one" aria-hidden="true" />
-        <div className="home-hero__orb home-hero__orb--two" aria-hidden="true" />
-
+        <video
+          className="home-hero__video"
+          src={heroVideoScenes[0]}
+          autoPlay
+          muted
+          playsInline
+          preload="metadata"
+          aria-hidden="true"
+          tabIndex={-1}
+          onLoadedMetadata={(event) => {
+            event.currentTarget.playbackRate = 1.35;
+          }}
+          onEnded={advanceHeroVideo}
+        />
         <div className="home-hero__inner">
           <div className="home-hero__content">
             <div className="home-eyebrow">
-              <span className="home-eyebrow__dot" aria-hidden="true" />
-              Studio web indépendant · Var & à distance
+              Développeur web indépendant · Var & à distance
             </div>
 
             <h1 id="home-main-title">
-              Des sites web qui marquent les esprits
-              <span> et font grandir votre activité.</span>
+              Des sites web<br />
+              <em>à votre image.</em>
             </h1>
 
             <p className="home-hero__description">
-              DEVOM imagine et développe des expériences digitales modernes,
-              rapides et sur mesure pour les entrepreneurs, indépendants et
-              entreprises qui veulent se démarquer.
+              Des expériences digitales élégantes, pensées avec soin et
+              développées pour donner à votre activité toute sa place.
             </p>
 
             <div className="home-hero__actions">
               <Link to="/contact" className="home-button home-button--primary">
-                Démarrer un projet
+                Parlons de votre projet
                 <ArrowUpRight />
               </Link>
 
-              <Link to="/projets" className="home-button home-button--ghost">
-                Découvrir mes projets
-                <ArrowRight />
+              <Link to="/projets" className="home-button home-button--light">
+                Découvrir les projets
+                <ArrowUpRight />
               </Link>
             </div>
-
-            <div className="home-hero__trust" aria-label="Expertises principales">
-              <p>Une expertise complète</p>
-              <ul>
-                <li>Design UX/UI</li>
-                <li>React</li>
-                <li>Responsive</li>
-                <li>Performance</li>
-              </ul>
-            </div>
           </div>
 
-          <div className="home-showcase" aria-hidden="true">
-            <div className="home-showcase__browser">
-              <div className="home-showcase__toolbar">
-                <div className="home-showcase__dots">
-                  <span />
-                  <span />
-                  <span />
-                </div>
-                <div className="home-showcase__address">devom.fr</div>
-                <div className="home-showcase__toolbar-mark" />
-              </div>
+        </div>
 
-              <div className="home-showcase__screen">
-                <div className="home-showcase__nav">
-                  <strong>DEVOM<span>.</span></strong>
-                  <div>
-                    <i />
-                    <i />
-                    <i />
-                  </div>
-                </div>
-
-                <div className="home-showcase__copy">
-                  <span>EXPÉRIENCE DIGITALE</span>
-                  <h2>
-                    Votre idée.
-                    <br />
-                    <em>Notre savoir-faire.</em>
-                  </h2>
-                  <p />
-                  <p />
-                  <button type="button" tabIndex="-1">
-                    Découvrir <ArrowUpRight />
-                  </button>
-                </div>
-
-                <div className="home-showcase__art">
-                  <div className="home-showcase__shape home-showcase__shape--back" />
-                  <div className="home-showcase__shape home-showcase__shape--front">
-                    <span>D</span>
-                  </div>
-                  <div className="home-showcase__ring" />
-                </div>
-              </div>
-            </div>
-
-            <div className="home-showcase__floating home-showcase__floating--score">
-              <span>Performance</span>
-              <strong>98</strong>
-              <div><i /><i /><i /><i /><i /></div>
-            </div>
-
-            <div className="home-showcase__floating home-showcase__floating--status">
-              <span className="home-showcase__status-dot" />
-              Disponible pour un projet
-            </div>
-          </div>
+        <div className="home-hero__meta">
+          <span>DEVOM — Design & développement web</span>
+          <a href="#services">Défiler pour découvrir ↓</a>
         </div>
 
         <a className="home-scroll-hint" href="#services" aria-label="Voir les services">
@@ -292,11 +251,13 @@ const Home = () => {
                   <span>0{index + 1}</span>
                 </div>
                 <div className="home-project-card__canvas">
-                  <span className="home-project-card__monogram">{project.monogram}</span>
-                  <div className="home-project-card__line home-project-card__line--short" />
-                  <div className="home-project-card__line" />
-                  <div className="home-project-card__button" />
-                  <div className="home-project-card__decor" />
+                  <img
+                    className="home-project-card__logo"
+                    src={project.logo}
+                    alt={project.logoAlt}
+                    loading="lazy"
+                    decoding="async"
+                  />
                 </div>
               </div>
 
